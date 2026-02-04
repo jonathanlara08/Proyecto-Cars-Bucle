@@ -1,0 +1,21 @@
+name: aplicacion1
+description: Flutter demo UI
+publish_to: "none"
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/lamborghini-aventador-rain.jpg
+    - assets/front-view-black-sedan-sport-car-bridge.jpg
+    - assets/rainbow-end-road-landscape.jpg
+    - assets/sunset-supercar.jpg
